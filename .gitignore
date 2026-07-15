@@ -9,3 +9,20 @@ dist/
 build/
 
 *.log
+
+# Generated runtime data
+server/uploads/
+server/vectorstore/
+
+# Environment variables
+.env
+.env.*
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build files
+dist/
+build/
